@@ -21,7 +21,7 @@ class Solution {
     public int minimumObstacles(int[][] grid) {
         n=grid.length;
         m=grid[0].length;
-        int[][] dist=new int[][];
+        int[][] dist=new int[n][m];
         for(int[] row:dist){
             Arrays.fill(row,Integer.MAX_VALUE);
         }
