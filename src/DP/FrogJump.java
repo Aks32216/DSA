@@ -45,6 +45,7 @@ class Solution {
         for(int[] arr:dp){
             Arrays.fill(arr,-1);
         }
+        mp.pu
         return solve(1,1,stones,mp,dp);
     }
 }
